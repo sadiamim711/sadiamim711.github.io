@@ -76,3 +76,21 @@ window.addEventListener("scroll", () => {
     sections.forEach((s) => { if (scrollY >= s.offsetTop - 140) current = s.id; });
     links.forEach((a) => a.classList.toggle("active", a.getAttribute("href") === "#" + current));
 });
+// Mobile menu toggle
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+function closeMenu() {
+    navLinks.classList.remove("open");
+    menuBtn.classList.remove("open");
+    menuBtn.setAttribute("aria-expanded", "false");
+}
+
+menuBtn.addEventListener("click", () => {
+    const isOpen = navLinks.classList.toggle("open");
+    menuBtn.classList.toggle("open", isOpen);
+    menuBtn.setAttribute("aria-expanded", isOpen);
+});
+
+// link e click korle menu bondho hobe
+navLinks.querySelectorAll("a").forEach((a) => a.addEventListener("click", closeMenu));
