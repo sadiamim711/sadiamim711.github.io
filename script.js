@@ -1,8 +1,10 @@
-// Type out the role once
-const roleText = "Competitive Programmer | Aspiring AI Engineer";
-const typed = document.getElementById("typed");
-let c = 0;
+// Tells the CSS that JavaScript is running (so .reveal sections may start hidden)
+document.body.classList.add("js");
 
+// ---- Typing animation (only if the page has #typed) ----
+const typed = document.getElementById("typed");
+const roleText = "Competitive Programmer | Aspiring AI Engineer";
+let c = 0;
 function type() {
   typed.textContent = roleText.slice(0, c);
   if (c < roleText.length) {
@@ -10,55 +12,9 @@ function type() {
     setTimeout(type, 80);
   }
 }
-if (typed) {
-  type();
-}
+if (typed) type();
 
-// Code-rain background
-const canvas = document.getElementById("rain");
-const ctx = canvas ? canvas.getContext("2d") : null;
-const chars = "01<>/{}();=+$#";
-let drops = [];
-let lastWidth = window.innerWidth;
-
-function sizeCanvas() {
-  canvas.width = window.innerWidth;
-  canvas.height = window.innerHeight;
-  drops = Array(Math.floor(canvas.width / 18))
-    .fill(0)
-    .map(() => Math.random() * -50);
-}
-
-function rain() {
-  ctx.fillStyle = "rgba(13, 17, 23, 0.12)";
-  ctx.fillRect(0, 0, canvas.width, canvas.height);
-  ctx.fillStyle = "#7cfc98";
-  ctx.font = "15px monospace";
-  drops.forEach((y, i) => {
-    ctx.fillText(
-      chars[Math.floor(Math.random() * chars.length)],
-      i * 18,
-      y * 18,
-    );
-    drops[i] = y * 18 > canvas.height && Math.random() > 0.975 ? 0 : y + 1;
-  });
-}
-
-if (canvas) {
-  sizeCanvas();
-  // phone e address bar uthle-namle rain restart na hoye, shudhu width badle hole
-  window.addEventListener("resize", () => {
-    if (window.innerWidth !== lastWidth) {
-      lastWidth = window.innerWidth;
-      sizeCanvas();
-    }
-  });
-  if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-    setInterval(rain, 70);
-  }
-}
-
-// Reveal sections + count-up numbers
+// ---- Reveal sections + count-up numbers ----
 function countUp(el) {
   const target = +el.dataset.count;
   let n = 0;
@@ -69,7 +25,6 @@ function countUp(el) {
     if (n === target) clearInterval(timer);
   }, 25);
 }
-
 const io = new IntersectionObserver(
   (entries) => {
     entries.forEach((e) => {
@@ -79,23 +34,13 @@ const io = new IntersectionObserver(
       io.unobserve(e.target);
     });
   },
-  { threshold: 0, rootMargin: "0px 0px -80px 0px" },
+  { threshold: 0, rootMargin: "0px 0px -60px 0px" },
 );
 document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
 
-// Glow that follows the mouse on cards
-document.querySelectorAll(".card").forEach((card) => {
-  card.addEventListener("mousemove", (e) => {
-    const b = card.getBoundingClientRect();
-    card.style.setProperty("--x", e.clientX - b.left + "px");
-    card.style.setProperty("--y", e.clientY - b.top + "px");
-  });
-});
-
-// Highlight current nav link
+// ---- Highlight current nav link ----
 const links = document.querySelectorAll(".links a");
 const sections = document.querySelectorAll("section[id]");
-
 function updateActive() {
   let current = "";
   sections.forEach((s) => {
@@ -106,42 +51,53 @@ function updateActive() {
 window.addEventListener("scroll", updateActive);
 updateActive();
 
-// Mobile 3-dot menu
+// ---- Mobile 3-dot menu ----
 const menuBtn = document.getElementById("menuBtn");
 const navLinks = document.getElementById("navLinks");
-
 if (menuBtn && navLinks) {
-  function closeMenu() {
+  const closeMenu = () => {
     navLinks.classList.remove("open");
-    menuBtn.classList.remove("open");
     menuBtn.setAttribute("aria-expanded", "false");
-  }
-
+  };
   menuBtn.addEventListener("click", () => {
     const isOpen = navLinks.classList.toggle("open");
-    menuBtn.classList.toggle("open", isOpen);
     menuBtn.setAttribute("aria-expanded", isOpen);
   });
-
-  // link e chaple menu bondho
   navLinks
     .querySelectorAll("a")
     .forEach((a) => a.addEventListener("click", closeMenu));
-
-  // menu er baire chaple bondho
   document.addEventListener("click", (e) => {
     if (!navLinks.contains(e.target) && !menuBtn.contains(e.target))
       closeMenu();
   });
 }
-// Email button: phone e email app, PC te Gmail website
-const mailBtn = document.getElementById("mailBtn");
 
+// ---- Light / dark theme (remembered in the browser) ----
+const themeBtn = document.getElementById("themeBtn");
+const root = document.documentElement;
+function setTheme(t) {
+  root.dataset.theme = t;
+  if (themeBtn) themeBtn.textContent = t === "light" ? "☾" : "☀";
+  try {
+    localStorage.setItem("theme", t);
+  } catch (e) {}
+}
+let saved = "dark";
+try {
+  saved = localStorage.getItem("theme") || "dark";
+} catch (e) {}
+setTheme(saved);
+if (themeBtn)
+  themeBtn.addEventListener("click", () =>
+    setTheme(root.dataset.theme === "light" ? "dark" : "light"),
+  );
+
+// ---- Email button: phone opens email app, PC opens Gmail ----
+const mailBtn = document.getElementById("mailBtn");
 if (mailBtn) {
   mailBtn.addEventListener("click", (e) => {
-    const isPhone = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
-    if (!isPhone) {
-      e.preventDefault(); // mailto: bondho
+    if (!/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)) {
+      e.preventDefault();
       window.open(
         "https://mail.google.com/mail/?view=cm&fs=1&to=sadiaahmedmim84@gmail.com",
         "_blank",
