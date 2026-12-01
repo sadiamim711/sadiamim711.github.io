@@ -1,19 +1,24 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio of Sadia Ahmed Mim, CSE student, competitive programmer and aspiring AI engineer.">
+    <meta name="description"
+        content="Portfolio of Sadia Ahmed Mim, CSE student, competitive programmer and aspiring AI engineer.">
     <title>Sadia Ahmed Mim | Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
     <!-- Decorative code-rain background (drawn by script.js) -->
     <canvas id="rain" aria-hidden="true"></canvas>
 
     <nav>
         <a href="#top" class="logo">Sadia Ahmed Mim</a>
-        <div class="links" id="navLinks" >
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle menu"
+            aria-expanded="false"><span></span><span></span><span></span></button>
+        <div class="links" id="navLinks">
             <a href="#about">About</a>
             <a href="#projects">Projects</a>
             <a href="#skills">Skills</a>
@@ -32,10 +37,10 @@
                 <span>sadia@portfolio:~</span>
             </div>
             <div class="body">
-                <p><b>$</b> whoami</p>
                 <h1>Sadia Ahmed Mim</h1>
                 <p class="role"><span id="typed"></span><em class="cursor"></em></p>
-                <p class="intro">CSE student at Southeast University, passionate about solving problems and building intelligent systems.</p>
+                <p class="intro">CSE student at Southeast University, passionate about solving problems and building
+                    intelligent systems.</p>
                 <div class="actions">
                     <a href="#projects" class="btn">Explore My Work</a>
                     <a href="Sadia_Ahmed_Mim_CV.pdf" class="btn btn-outline" download>Download CV</a>
@@ -53,22 +58,49 @@
         <!-- data-count = the number each counter animates up to (used by script.js) -->
         <section class="stats reveal">
             <div class="card stat"><strong data-count="190">0</strong><span>Codeforces problems</span></div>
-            <div class="card stat"><strong data-count="250">0</strong><span>CodeChef problems</span></div>
+            <div class="card stat"><strong data-count="290">0</strong><span>CodeChef problems</span></div>
             <div class="card stat"><strong data-count="30">0</strong><span>LeetCode problems</span></div>
             <div class="card stat"><strong data-count="87">0</strong><span>hrs pen-testing training</span></div>
         </section>
 
         <!-- ================= ABOUT ================= -->
-        <section id="about" class="reveal">
-            <p class="tag">Who I am</p>
-            <h2>About Me</h2>
-            <p class="lead">
-                I'm a Computer Science student at Southeast University, Dhaka, aspiring to become an
-                AI engineer. Competitive programming has sharpened my analytical thinking and
-                problem-solving skills, and I also have a strong interest in cybersecurity.
-                I enjoy learning by building projects and challenging myself.
-            </p>
-        </section>
+    <section id="about" class="reveal">
+        <p class="tag">Who I am</p>
+        <h2>About Me</h2>
+        <div class="about-grid">
+            <div class="about-text">
+                <p class="lead">I am a Computer Science and Engineering student at Southeast University with a strong interest in
+                    <strong>programming</strong>, <strong>problem-solving</strong>, and continuous learning.</p>
+            
+                <p class="lead">I have solved <strong>600+ problems</strong> across different online judges and participated in
+                    <strong>30+ contests</strong>, including BdGPC 2026, ICPC Preliminary 2026, and SEU CSE Carnival. I also join
+                    Southeast University's monthly programming contests regularly to keep improving.</p>
+            
+                <p class="lead">Competitive programming has grown my interest in <strong>algorithms</strong>, <strong>data
+                        structures</strong>, and logical thinking. I enjoy learning through hands-on experience, and I believe
+                    consistency, curiosity, and learning from mistakes are essential parts of becoming a better engineer.</p>
+            
+                <p class="lead">I have also explored <strong>cybersecurity</strong> and earned a penetration testing certification
+                    along the way, but my main interest now is in <strong>AI engineering</strong>, and that is the direction I am
+                    working toward.</p>
+            </div>
+    
+            <div class="about-side">
+                <div class="card focus">
+                    <i>🧠</i>
+                    <h3>AI Engineering</h3>
+                </div>
+                <div class="card focus">
+                    <i>💻</i>
+                    <h3>Software Development</h3>
+                </div>
+                <div class="card focus">
+                    <i>⚔️</i>
+                    <h3>Competitive Programming</h3>
+                </div>
+            </div>
+        </div>
+    </section>
 
         <!-- ================= PROJECTS ================= -->
         <section id="projects" class="reveal">
@@ -77,7 +109,8 @@
             <div class="grid">
                 <div class="card project">
                     <h3>Zoo Management System</h3>
-                    <p>A role-based desktop application with separate User and Admin roles. Includes registration, login, profile management, ticket purchasing, and animal &amp; food management.</p>
+                    <p>A role-based desktop application with separate User and Admin roles. Includes registration,
+                        login, profile management, ticket purchasing, and animal &amp; food management.</p>
                     <span>Java · JavaFX (Scene Builder) · MySQL</span>
                 </div>
                 <div class="card project">
@@ -99,7 +132,8 @@
             <h2>My Skills</h2>
             <div class="chips">
                 <span>Java</span><span>C++</span><span>SQL</span><span>MySQL</span><span>OOP</span>
-                <span>JavaFX</span><span>Penetration Testing</span><span>Competitive Programming</span><span>Problem Solving</span>
+                <span>JavaFX</span><span>Penetration Testing</span><span>Competitive Programming</span><span>Problem
+                    Solving</span>
             </div>
         </section>
 
@@ -132,135 +166,99 @@
             <p class="tag">Milestones</p>
             <h2>Achievements</h2>
             <div class="grid two">
-                <div class="card ach">
+                     <div class="card ach">
                     <i>🏆</i>
-                    <div>
-                        <h3>25th Position, BdGPC 2026</h3>
-                        <p>Bangladesh Girls' Programming Contest (BdGPC) 2026, National Round.</p>
-                    </div>
+                <div>
+                    <h3>25th Position Nationwide, BdGPC 2026</h3>
+                    <p>Ranked 25th overall in the whole country in the Bangladesh Girls' Programming Contest (BdGPC) 2026, National
+                        Round.</p>
                 </div>
+                </div>
+                     <div class="card ach">
+                                    <i>🏅</i>
+                                    <div>
+                                        <h3>ICPC Preliminary 2026</h3>
+                                        <p>Participated in the ICPC Preliminary 2026. Our team, SEU_Deadlock, ranked 8th at Southeast University.</p>
+                                    </div>
+                                </div>
                 <div class="card ach">
                     <i>💻</i>
                     <div>
                         <h3>Competitive Programming</h3>
                         <p>Active on Codeforces, CodeChef and LeetCode.</p>
+                        <p>Solved 600+ problems across competitive programming platforms, including Codeforces, CodeChef and LeetCode.</p>
                         <div class="mini">
-                            <a href="https://codeforces.com/profile/sadia098" target="_blank" rel="noopener">Codeforces</a>
-                            <a href="https://www.codechef.com/users/cute_trick_81" target="_blank" rel="noopener">CodeChef</a>
+                            <a href="https://codeforces.com/profile/sadia098" target="_blank"
+                                rel="noopener">Codeforces</a>
+                            <a href="https://www.codechef.com/users/cute_trick_81" target="_blank"
+                                rel="noopener">CodeChef</a>
                             <a href="https://leetcode.com/u/sadia098/" target="_blank" rel="noopener">LeetCode</a>
                         </div>
                     </div>
                 </div>
+                                <div class="card ach">
+                                    <i>📐</i>
+                                    <div>
+                                        <h3>17th National Undergraduate Mathematics Olympiad 2026</h3>
+                                        <p>Attended the Dhaka North Region final, held at BRAC University on 06 November 2026.</p>
+                                    </div>
+                                </div>
             </div>
         </section>
 
         <!-- ================= CERTIFICATES ================= -->
-        <!-- Each card uses its image 3 times: thumbnail link, <img>, and the button. -->
+        <!-- Only the 3 featured certificates are shown here; the rest are on certificates.html -->
         <section id="certificates" class="reveal">
-            <p class="tag">My credentials</p>
-            <h2>Certificates</h2>
+            <div class="section-head">
+                <div>
+                    <p class="tag">My credentials</p>
+                    <h2>Certificates</h2>
+                </div>
+                <a href="certificates.html" class="btn btn-outline view-more">View More Certificates &rarr;</a>
+            </div>
             <p class="cert-sub">Certificates from contests, courses and training programs.</p>
-            <div class="cert-grid">
+
+            <div class="cert-grid cols-3">
 
                 <div class="card cert">
-                    <a href="certificates/girls-programming-contest.jpg" class="cert-thumb" target="_blank" rel="noopener">
-                        <img src="certificates/girls-programming-contest.jpg" alt="Bangladesh Girls' Programming Contest 2026 certificate" loading="lazy">
+                    <a href="certificates/girls-programming-contest.jpg" class="cert-thumb"
+                        rel="noopener">
+                        <img src="certificates/girls-programming-contest.jpg"
+                            alt="Bangladesh Girls' Programming Contest 2026 certificate" loading="lazy">
                     </a>
                     <h3>Bangladesh Girls' Programming Contest 2026</h3>
                     <p class="cert-org">Bangladesh Freedom Foundation (BFF)</p>
                     <p class="cert-date">13 November 2026</p>
-                    <p class="cert-desc">Participated in the National Round, University category, held at the University of Asia Pacific, Dhaka. Secured 25th position.</p>
-                    <a href="certificates/girls-programming-contest.jpg" class="btn btn-outline small" target="_blank" rel="noopener">View Certificate</a>
+                    <p class="cert-desc">Participated in the National Round, University category, held at the University of Asia Pacific,
+                                            Dhaka. Ranked 25th overall in the country.</p>
+                    <a href="certificates/girls-programming-contest.jpg" class="btn btn-outline small"
+                        rel="noopener">View Certificate</a>
                 </div>
 
                 <div class="card cert">
-                    <a href="certificates/cpte-mile2.jpg" class="cert-thumb" target="_blank" rel="noopener">
-                        <img src="certificates/cpte-mile2.jpg" alt="C)PTE: Certified Penetration Testing Engineer certificate" loading="lazy">
+                    <a href="certificates/cpte-mile2.jpg" class="cert-thumb">
+                        <img src="certificates/cpte-mile2.jpg"
+                            alt="C)PTE: Certified Penetration Testing Engineer certificate" loading="lazy">
                     </a>
                     <h3>C)PTE: Certified Penetration Testing Engineer</h3>
                     <p class="cert-org">Mile2</p>
                     <p class="cert-date">Issued 06/09/2026</p>
                     <p class="cert-desc">Valid through 06/08/2029.</p>
-                    <a href="certificates/cpte-mile2.jpg" class="btn btn-outline small" target="_blank" rel="noopener">View Certificate</a>
+                    <a href="certificates/cpte-mile2.jpg" class="btn btn-outline small"
+                        rel="noopener">View Certificate</a>
                 </div>
 
                 <div class="card cert">
-                    <a href="certificates/pentest-hands-on.jpg" class="cert-thumb" target="_blank" rel="noopener">
-                        <img src="certificates/pentest-hands-on.jpg" alt="Applied Penetration Testing Engineer: Hands-on certificate" loading="lazy">
+                    <a href="certificates/pentest-hands-on.jpg" class="cert-thumb">
+                        <img src="certificates/pentest-hands-on.jpg"
+                            alt="Applied Penetration Testing Engineer: Hands-on certificate" loading="lazy">
                     </a>
                     <h3>Applied Penetration Testing Engineer: Hands-on</h3>
                     <p class="cert-org">EDGE-CSE CUET DST Project</p>
                     <p class="cert-date">Apr – May 2026</p>
                     <p class="cert-desc">87 hours of hands-on training.</p>
-                    <a href="certificates/pentest-hands-on.jpg" class="btn btn-outline small" target="_blank" rel="noopener">View Certificate</a>
-                </div>
-                
-                <div class="card cert">
-                    <a href="certificates/math-olympiad.jpg" class="cert-thumb" target="_blank" rel="noopener">
-                        <img src="certificates/math-olympiad.jpg" alt="17th National Undergraduate Mathematics Olympiad 2026 certificate" loading="lazy">
-                    </a>
-                    <h3>17th National Undergraduate Mathematics Olympiad 2026</h3>
-                    <p class="cert-org">Bangladesh Mathematical Society – AF Mujibur Rahman Foundation</p>
-                    <p class="cert-date">06 November 2026</p>
-                    <p class="cert-desc">Contestant in the Dhaka North Region, held at BRAC University, Dhaka.</p>
-                    <a href="certificates/math-olympiad.jpg" class="btn btn-outline small" target="_blank" rel="noopener">View Certificate</a>
-                </div>
-
-                
-                <div class="card cert">
-                    <a href="certificates/ict-olympiad-duet.jpg" class="cert-thumb" target="_blank" rel="noopener">
-                        <img src="certificates/ict-olympiad-duet.jpg" alt="ICT Olympiad, DUET CSE Carnival 2026 certificate" loading="lazy">
-                    </a>
-                    <h3>ICT Olympiad, DUET CSE Carnival 2026</h3>
-                    <p class="cert-org">Dept. of CSE, DUET</p>
-                    <p class="cert-date">26 June 2026</p>
-                    <p class="cert-desc">Participant, held at DUET, Gazipur.</p>
-                    <a href="certificates/ict-olympiad-duet.jpg" class="btn btn-outline small" target="_blank" rel="noopener">View Certificate</a>
-                </div>
-                 <div class="card cert">
-                    <a href="certificates/intro-cybersecurity.jpg" class="cert-thumb" target="_blank" rel="noopener">
-                        <img src="certificates/intro-cybersecurity.jpg" alt="Introduction to Cybersecurity certificate" loading="lazy">
-                    </a>
-                    <h3>Introduction to Cybersecurity</h3>
-                    <p class="cert-org">Cisco Networking Academy</p>
-                    <p class="cert-date">Issued May 5, 2026</p>
-                    <p class="cert-desc">Student-level credential covering online safety, common cyber threats and protection strategies.</p>
-                    <a href="certificates/intro-cybersecurity.jpg" class="btn btn-outline small" target="_blank" rel="noopener">View Certificate</a>
-                </div>
-
-                
-                <div class="card cert">
-                    <a href="certificates/codechef-camp.jpg" class="cert-thumb" target="_blank" rel="noopener">
-                        <img src="certificates/codechef-camp.jpg" alt="CodeChef Camp 2.0 certificate" loading="lazy">
-                    </a>
-                    <h3>CodeChef Camp 2.0</h3>
-                    <p class="cert-org">Shohoj Coding</p>
-                    <p class="cert-date">12 Feb – 17 May 2026</p>
-                    <p class="cert-desc">2-month online course. Certificate issued 12 June 2026.</p>
-                    <a href="certificates/codechef-camp.jpg" class="btn btn-outline small" target="_blank" rel="noopener">View Certificate</a>
-                </div>
-
-                <div class="card cert">
-                    <a href="certificates/ai-codelab.jpg" class="cert-thumb" target="_blank" rel="noopener">
-                        <img src="certificates/ai-codelab.jpg" alt="AI CodeLab Program 2026 certificate" loading="lazy">
-                    </a>
-                    <h3>AI CodeLab Program 2026</h3>
-                    <p class="cert-org">IEEE Computer Society SEU SBC &amp; Dept. of CSE, Southeast University</p>
-                    <p class="cert-desc">Participation award. Foundational knowledge of modern AI concepts, agentic AI and real-world AI solution design.</p>
-                    <a href="certificates/ai-codelab.jpg" class="btn btn-outline small" target="_blank" rel="noopener">View Certificate</a>
-                </div>
-
-               
-
-                <div class="card cert">
-                    <a href="certificates/cp-and-research.jfif" class="cert-thumb" target="_blank" rel="noopener">
-                        <img src="certificates/cp-and-research.jpg" alt="Programming Contests &amp; Research (Webinar) certificate" loading="lazy">
-                    </a>
-                    <h3>Programming Contests &amp; Research (Webinar)</h3>
-                    <p class="cert-org">IEEE Computer Society SEU Student Branch</p>
-                    <p class="cert-date">December 26, 2025</p>
-                    <p class="cert-desc">Participation certificate.</p>
-                    <a href="certificates/cp-and-research.jpg" class="btn btn-outline small" target="_blank" rel="noopener">View Certificate</a>
+                    <a href="certificates/pentest-hands-on.jpg" class="btn btn-outline small"
+                        rel="noopener">View Certificate</a>
                 </div>
 
             </div>
@@ -272,16 +270,22 @@
             <h2>Contact Me</h2>
             <p class="lead">Feel free to reach out for opportunities or collaboration.</p>
             <div class="actions">
-                <a href="mailto:sadiaahmedmim84@gmail.com" class="btn">Send Me an Email</a>
-                <a href="https://github.com/sadiamim711" class="btn btn-outline" target="_blank" rel="noopener">GitHub</a>
-                <a href="https://www.linkedin.com/in/sadia-ahmed-mim-0762b1380/" class="btn btn-outline" target="_blank" rel="noopener">LinkedIn</a>
-                <a href="https://www.facebook.com/sa.mim.39545464" class="btn btn-outline" target="_blank" rel="noopener">Facebook</a>
+                <a href="mailto:sadiaahmedmim84@gmail.com?subject=Hello%20from%20your%20portfolio" class="btn">Send Me an Email</a>
+                <a href="https://github.com/sadiamim711" class="btn btn-outline" target="_blank"
+                    rel="noopener">GitHub</a>
+                <a href="https://www.linkedin.com/in/sadia-ahmed-mim-0762b1380/" class="btn btn-outline" target="_blank"
+                    rel="noopener">LinkedIn</a>
+                <a href="https://www.facebook.com/sa.mim.39545464" class="btn btn-outline" target="_blank"
+                    rel="noopener">Facebook</a>
             </div>
         </section>
     </main>
 
-    <footer><p>© 2026 Sadia Ahmed Mim · Built with HTML, CSS &amp; JavaScript</p></footer>
+    <footer>
+        <p>© 2026 Sadia Ahmed Mim · Built with HTML, CSS &amp; JavaScript</p>
+    </footer>
 
     <script src="script.js"></script>
 </body>
+
 </html>
