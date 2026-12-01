@@ -138,12 +138,15 @@ if (menuBtn && navLinks) {
 const mailBtn = document.getElementById("mailBtn");
 
 if (mailBtn) {
-  const isPhone = window.matchMedia("(pointer: coarse)").matches;
-
-  if (!isPhone) {
-    mailBtn.href =
-      "https://mail.google.com/mail/?view=cm&fs=1&to=sadiaahmedmim84@gmail.com";
-    mailBtn.target = "_blank";
-    mailBtn.rel = "noopener";
-  }
+  mailBtn.addEventListener("click", (e) => {
+    const isPhone = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+    if (!isPhone) {
+      e.preventDefault(); // mailto: bondho
+      window.open(
+        "https://mail.google.com/mail/?view=cm&fs=1&to=sadiaahmedmim84@gmail.com",
+        "_blank",
+        "noopener",
+      );
+    }
+  });
 }
